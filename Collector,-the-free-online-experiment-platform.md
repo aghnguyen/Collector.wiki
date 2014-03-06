@@ -3,7 +3,7 @@ Welcome to the Collector wiki! This space should be updated soon-ish with inform
 ### Getting Started
 Go here to learn to get you up and running with Collector.  You will learn how to download the required files, install the necessary software, and run the sample files on your computer.
 
-### Trial Types
+### [Trial Types](Trial Types)
 See all of the different types of trials available in Collector.  The idea is that in the future people will be able to submit trials they've created and share them with the Collector community.
 
 ### Timing
