@@ -1,7 +1,3 @@
-Watch this space for documentation.
-
-coming soon.
-### Trial Types
 * Audio - Play sound files
 * Copy - Show "Cue:Target" pair with "Cue:____" below
 * FreeRecall - Give a prompt and have subjects type into a window
